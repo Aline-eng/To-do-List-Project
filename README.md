@@ -31,4 +31,18 @@ This project allows users to add, edit, mark as complete, and delete tasks — a
 
 1. Clone the repository:
    ```bash
-   git clone 
+   git clone https://github.com/Aline-eng/To-do-List-Project.git
+
+💡 Future Enhancements
+
+Add dark/light mode
+
+Add due dates and filtering
+
+Store todos using localStorage or a backend API
+
+🧑‍💻 Author
+
+Karlie Nzikwinkunda Aline
+🎓 Software Engineering Student | 💻 Passionate Web Developer
+📧 [alinenzikwinkunda@gmail.com]
